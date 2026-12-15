@@ -24,7 +24,7 @@ jobs:
 
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6.0.2
+        uses: actions/checkout@v7.0.1
 
       - name: Setup Node.js
         id: setup-node
